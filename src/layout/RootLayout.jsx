@@ -1,12 +1,14 @@
 import React from "react";
 import { Outlet } from "react-router";
+import Navbar from "../components/shared/navbar/Navbar";
+import Footer from "../components/shared/footer/Footer";
 
 const RootLayout = () => {
     return (
         <div>
-            <h1>Navbar</h1>
+            <Navbar />
             <Outlet />
-            <h1>Footer</h1>
+            <Footer />
         </div>
     )
 }

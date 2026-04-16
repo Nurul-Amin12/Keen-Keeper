@@ -4,6 +4,10 @@ import './index.css'
 import { RouterProvider } from 'react-router/dom'
 import { createBrowserRouter } from 'react-router'
 import RootLayout from './layout/RootLayout'
+import HomePage from './pages/HomePage/HomePage'
+import FriendDetails from './pages/FriendDetails/FriendDetails'
+import TimeLine from './pages/TimeLine/TimeLine'
+import Analysis from './pages/Analysis/Analysis'
 
 const router = createBrowserRouter (
   [
@@ -13,13 +17,22 @@ const router = createBrowserRouter (
       children: [
         {
           path: '/',
-          element: <h2>Home</h2>
+          element: <HomePage />
         },
         {
-          path: '/details',
-          element: <h2>Details</h2>
-        }
-      ]
+          path: '/friendDetails',
+          element: <FriendDetails />
+        },
+        {
+          path: '/timeLine',
+          element: <TimeLine />
+        },
+        {
+          path: '/analysis',
+          element: <Analysis />
+        },
+      ],
+      errorElement: <h1>This page is not found!</h1>
     },
   ]
 )
