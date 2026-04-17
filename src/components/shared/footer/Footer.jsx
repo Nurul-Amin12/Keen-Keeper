@@ -1,5 +1,4 @@
 import React from "react";
-
 import fbImg from "../../../assets/images/facebook.png";
 import instagramImg from "../../../assets/images/instagram.png";
 import xImg from "../../../assets/images/twitter.png";
@@ -48,7 +47,7 @@ const Footer = () => {
       
       {/* Bottom Bar */}
       <div className="mt-16 w-[80%] mx-auto pt-8 border-t border-zinc-600 flex flex-col text-gray-400 md:flex-row items-center justify-between gap-4 text-sm">
-        <div>© {new Date().getFullYear()} DigiTools. All rights reserved.</div>
+        <div>© {new Date().getFullYear()} KeenKeeper. All rights reserved.</div>
 
         <div className="flex gap-6">
           <a href="#" className="hover:text-red-400 transition">

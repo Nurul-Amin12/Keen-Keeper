@@ -1,9 +1,10 @@
 import React from "react";
-// import logoImg from "../../../src/assets/images/logo.png";
 import logoImg from "../../../assets/images/logo.png"; 
 import { MdOutlineHome } from "react-icons/md";
 import { RiTimeLine } from "react-icons/ri";
 import { ImStatsDots } from "react-icons/im";
+import { Link } from "react-router";
+import ButtonNav from "./ButtonNav";
 
 const Navbar = () => {
     return (
@@ -12,9 +13,15 @@ const Navbar = () => {
             <div className="w-[90%] mx-auto flex py-3 justify-between">
                 <img src={logoImg} alt="Logo" />
                 <div className="flex gap-3">
-                    <button className="btn"> <MdOutlineHome /> Home </button>
-                    <button className="btn"> <RiTimeLine /> Timeline </button>
-                    <button className="btn"> <ImStatsDots /> Stats </button>
+                    <ButtonNav to={'/'}>
+                        <button className="flex items-center gap-1"> <MdOutlineHome /> Home </button>
+                    </ButtonNav>
+                    <ButtonNav to={'/timeline'}>
+                        <button className="flex items-center gap-1"  > <RiTimeLine /> Timeline </button>
+                    </ButtonNav>
+                    <ButtonNav to={"/analysis"}>
+                        <button className="flex items-center gap-1" > <ImStatsDots /> Stats </button>
+                    </ButtonNav>
                 </div>
             </div>
         </div>

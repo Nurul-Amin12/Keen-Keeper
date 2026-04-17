@@ -8,6 +8,7 @@ import HomePage from './pages/HomePage/HomePage'
 import FriendDetails from './pages/FriendDetails/FriendDetails'
 import TimeLine from './pages/TimeLine/TimeLine'
 import Analysis from './pages/Analysis/Analysis'
+import NotFoundPage from './pages/NotFoundPage/NotFoundPage'
 
 const router = createBrowserRouter (
   [
@@ -32,7 +33,7 @@ const router = createBrowserRouter (
           element: <Analysis />
         },
       ],
-      errorElement: <h1>This page is not found!</h1>
+      errorElement: <NotFoundPage />
     },
   ]
 )
