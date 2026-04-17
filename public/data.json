@@ -45,7 +45,7 @@
     "tags": ["family", "cousin"],
     "bio": "My cousin who lives in Dhaka. We often talk about books.",
     "goal": 7,
-    "next_due_date": "January 20, 2025"
+    "next_due_date": "May 20, 2025"
   },
   {
     "id": 5,
@@ -69,7 +69,7 @@
     "tags": ["college", "study group"],
     "bio": "We studied computer science together. She loves coding challenges.",
     "goal": 8,
-    "next_due_date": "September 5, 2025"
+    "next_due_date": "July 5, 2025"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     "tags": ["travel", "photography"],
     "bio": "Met during a trip to Spain. He is a professional photographer.",
     "goal": 6,
-    "next_due_date": "December 20, 2025"
+    "next_due_date": "March 20, 2025"
   },
   {
     "id": 8,

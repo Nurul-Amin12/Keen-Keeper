@@ -21,7 +21,12 @@ const FriendDetails = () => {
     return (
     <div className="w-[80%] mx-auto py-20">
         { loading? 
-            ( <FadeLoader /> ) :
+            ( <div className="flex items-center justify-center my-30" > 
+                <FadeLoader /> 
+                </div>
+            ) 
+            
+            :
             ( <div className="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-5">
                 
                 <div className="flex flex-col justify-between gap-2">

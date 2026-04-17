@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { FadeLoader } from "react-spinners";
 import useFriends from "../../hooks/useFriends";
+import { Link } from "react-router";
 
 const ShowAllCard = () => {
 
@@ -15,7 +16,7 @@ const ShowAllCard = () => {
                 {
                     friends.map((friend,id)=> {
                         return (
-                            <div className="card shadow-2xl p-6 space-y-2 flex items-center transform transition duration-300 hover:scale-105 cursor-pointer">
+                            <Link to={`/friendDetails/${friend.id}`} className="card shadow-2xl p-6 space-y-2 flex items-center transform transition duration-300 hover:scale-105 cursor-pointer">
                                 <img className="rounded-full w-25" src={friend.picture} alt="picture" />
                                 <h2 className="text-[#244D3F] font-bold text-2xl"> {friend.name} </h2>
                                 <p className="text-[#64748B]"> {friend.days_since_contact}d ago </p>
@@ -30,7 +31,7 @@ const ShowAllCard = () => {
                                     { friend.status=== 'Almost Due' && <div className="badge bg-[#EFAD44] text-white">{friend.status}</div> }
                                     { friend.status=== 'On-Track' && <div className="badge bg-[#244D3F] text-white">{friend.status}</div> }
                                 </div>
-                            </div>
+                            </Link>
                         )
                     })
                 }
