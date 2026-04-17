@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useContext, useState } from "react";
 import { useParams } from "react-router";
 import useFriends from "../../hooks/useFriends";
 import { FadeLoader } from "react-spinners";
@@ -9,6 +9,8 @@ import SummaryCard from "../../components/homePage/SummaryCards";
 import callImg from "../../assets/images/call.png"
 import textImg from "../../assets/images/text.png"
 import videoImg from "../../assets/images/video.png"
+import { ContractsContext } from "../../context/ContractsProvider";
+import { toast } from "react-toastify";
 
 const FriendDetails = () => {
 
@@ -17,6 +19,25 @@ const FriendDetails = () => {
 
     const expectedFriend = friends.find((friend) => friend.id == id);
     console.log(expectedFriend,'friend');
+
+    const {contracts , setContracts} = useContext(ContractsContext)
+
+    const handleContracts = (contractImg, contractType) => {
+        const now = new Date();
+        // Custom format: Month Day, Year
+        const options = { year: "numeric", month: "long", day: "numeric", hour: "numeric", minute: "numeric", hour12: true };
+        const formattedDate = now.toLocaleDateString("en-US", options);
+
+        const contractFriend = {
+            icon: contractImg,
+            name: expectedFriend.name,
+            type: contractType,
+            time: formattedDate
+        }
+        setContracts([...contracts, contractFriend]);
+
+        toast.success(`${contractType} to ${expectedFriend.name}`)
+    }
 
     return (
     <div className="w-[80%] mx-auto py-20">
@@ -73,9 +94,9 @@ const FriendDetails = () => {
                     <div className="card shadow-lg border-gray-200 border p-6 flex-col justify-between gap-5">
                             <h2 className="text-[#244D3F] font-bold text-2xl"> Quick Chick-In </h2>
                         <div className="grid grid-cols-3 gap-3">
-                            <button className="btn flex flex-col p-11"> <img src={callImg} /> <p>Call</p> </button>
-                            <button className="btn flex flex-col p-11"> <img src={textImg} /> <p>Text</p> </button>
-                            <button className="btn flex flex-col p-11"> <img src={videoImg}  /> <p>Video</p> </button>
+                            <button className="btn flex flex-col p-11" onClick={()=>handleContracts("callImg", "Call")} > <img src={callImg} /> <p>Call</p> </button>
+                            <button className="btn flex flex-col p-11" onClick={()=>handleContracts("textImg", "Text")} > <img src={textImg} /> <p>Text</p> </button>
+                            <button className="btn flex flex-col p-11" onClick={()=>handleContracts("videoImg", "Video")} > <img src={videoImg}  /> <p>Video</p> </button>
                         </div>
                     </div>
                 
