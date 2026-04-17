@@ -18,7 +18,6 @@ const FriendDetails = () => {
     const {friends, loading} = useFriends();
 
     const expectedFriend = friends.find((friend) => friend.id == id);
-    console.log(expectedFriend,'friend');
 
     const {contracts , setContracts} = useContext(ContractsContext)
 

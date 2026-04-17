@@ -25,7 +25,7 @@ export const router = createBrowserRouter (
           element: <TimeLine />
         },
         {
-          path: '/analysis',
+          path: '/Analysis',
           element: <Analysis />
         },
       ],
