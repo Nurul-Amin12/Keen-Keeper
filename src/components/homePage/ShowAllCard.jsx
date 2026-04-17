@@ -11,12 +11,13 @@ const ShowAllCard = () => {
     <>
         { loading? 
             ( <FadeLoader /> ) :
-            ( <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
-
+            ( <div className="border-t pt-5 border-gray-300">
+                <h2 className="font-bold text-2xl text-[#244D3F] mb-3 text-left">Your Friends</h2>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
                 {
                     friends.map((friend,id)=> {
                         return (
-                            <Link to={`/friendDetails/${friend.id}`} key={id} className="card shadow-2xl p-6 space-y-2 flex items-center transform transition duration-300 hover:scale-105 cursor-pointer">
+                            <Link to={`/friendDetails/${friend.id}`} key={id} className="card shadow-2xl p-6 border-gray-200 border space-y-2 flex items-center transform transition duration-300 hover:scale-105 cursor-pointer">
                                 <img className="rounded-full w-25" src={friend.picture} alt="picture" />
                                 <h2 className="text-[#244D3F] font-bold text-2xl"> {friend.name} </h2>
                                 <p className="text-[#64748B]"> {friend.days_since_contact}d ago </p>
@@ -36,6 +37,7 @@ const ShowAllCard = () => {
                     })
                 }
 
+                </div>
             </div> )
         }
     </>

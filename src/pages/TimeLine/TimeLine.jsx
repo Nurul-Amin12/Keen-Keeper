@@ -27,7 +27,7 @@ const TimelineFilter = () => {
         </select>
         
         { filteredContracts.length ? 
-            <div className="my-5 space-y-3 py-15 px-5 border-gray-300 border shadow">
+            <div className="my-5 space-y-3 py-15 px-5 border-gray-200 border shadow">
                     {filteredContracts.map((contract, id) => (
                         <div className="card bg-white shadow-lg border border-gray-200 flex-row items-center gap-5 p-5 transform transition duration-300 hover:scale-101 cursor-pointer" key={id}>
                             {contract.icon === "callImg" && <img className="w-10" src={callImg} />}

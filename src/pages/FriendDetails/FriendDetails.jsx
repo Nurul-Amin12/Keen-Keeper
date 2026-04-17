@@ -76,7 +76,7 @@ const FriendDetails = () => {
                 </div>
 
                 <div className="space-y-5">
-                    <div className="grid grid-cols-3 gap-5">
+                    <div className="grid grid-cols-3 gap-5 text-center">
                         <SummaryCard count={expectedFriend.days_since_contact} about="Days Since Contact" />
                         <SummaryCard count={expectedFriend.goal} about="Goal (Days)" />
                         <SummaryCard count={expectedFriend.next_due_date} about="Next Due" />

@@ -21,9 +21,9 @@ const Analysis = () => {
   return (
     <div className="w-[80%] mx-auto my-15">
 
-        <h2 className="font-bold text-2xl text-[#244D3F] mb-3">Timeline</h2>
+        <h2 className="font-bold text-2xl text-[#244D3F] mb-3">Friendship Analytics</h2>
        
-        <div className="my-5 space-y-3 py-5 px-5 border-gray-300 border shadow">
+        <div className="my-5 space-y-3 py-5 px-5 border-gray-200 border shadow">
             <p className="font-semibold">By Interaction Type</p>
 
             { contracts.length > 0 ?
