@@ -9,8 +9,8 @@ import ButtonNav from "./ButtonNav";
 const Navbar = () => {
     return (
     <> 
-        <div className="shadow-lg border border-b-gray-300">
-            <div className="w-[90%] mx-auto flex py-3 justify-between">
+        <div className="shadow-lg border-b-gray-300">
+            <div className="w-[90%] mx-auto flex py-4 justify-between">
                 <img src={logoImg} alt="Logo" />
                 <div className="flex gap-3">
                     <ButtonNav to={'/'}>

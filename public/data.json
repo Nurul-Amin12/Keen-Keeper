@@ -9,7 +9,7 @@
     "tags": ["college", "close friend"],
     "bio": "Met in university. Love hiking together.",
     "goal": 14,
-    "next_due_date": "2025-07-20"
+    "next_due_date":  "April 20, 2025"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
     "tags": ["school", "best friend"],
     "bio": "We grew up in Chattogram. She is passionate about painting.",
     "goal": 10,
-    "next_due_date": "2025-04-25"
+    "next_due_date": "April 14, 2026"
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
     "tags": ["work", "mentor"],
     "bio": "My colleague at the software company. Loves playing chess.",
     "goal": 10,
-    "next_due_date": "2025-04-28"
+    "next_due_date": "May 20, 2025"
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
     "tags": ["family", "cousin"],
     "bio": "My cousin who lives in Dhaka. We often talk about books.",
     "goal": 7,
-    "next_due_date": "2025-04-19"
+    "next_due_date": "January 20, 2025"
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
     "tags": ["gym", "travel buddy"],
     "bio": "Met at the local gym. We traveled to Nepal together.",
     "goal": 14,
-    "next_due_date": "2025-07-22"
+    "next_due_date": "March 25, 2026"
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
     "tags": ["college", "study group"],
     "bio": "We studied computer science together. She loves coding challenges.",
     "goal": 8,
-    "next_due_date": "2025-04-24"
+    "next_due_date": "September 5, 2025"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     "tags": ["travel", "photography"],
     "bio": "Met during a trip to Spain. He is a professional photographer.",
     "goal": 6,
-    "next_due_date": "2025-04-18"
+    "next_due_date": "December 20, 2025"
   },
   {
     "id": 8,
@@ -93,6 +93,6 @@
     "tags": ["school", "neighbor"],
     "bio": "She was my neighbor in childhood. Loves gardening.",
     "goal": 12,
-    "next_due_date": "2025-04-30"
+    "next_due_date": "June 17, 2025"
   }
 ]
